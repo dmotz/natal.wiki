@@ -23,7 +23,7 @@ test making a change live
 
 ```clojure
 (in-ns 'future-app.core)
-(swap! app-state assoc :text "Hello Native World")
+(swap! app-state assoc :app/msg "Hello Native World")
 ```
 
 ## rocking some emacs
